@@ -1,1 +1,1 @@
-faq-github.netlify.app
+https://faq-github.netlify.app
